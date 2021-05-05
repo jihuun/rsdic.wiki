@@ -19,7 +19,7 @@ Tap 은 homebrew에서 제공하는 third-party 저장소를 등록하는 방법
 
 # 바이너리 생성 및 release
 
-- `rsdic-mac.tar.gz` 생성  
+- `rsdic.tar.gz` 생성  
 ```sh
 cargo build --release
 cd target/release
